@@ -45,6 +45,3 @@ npm install
 ### Остальное
 
 Все остальные файлы в проекте являются служебными. Пожалуйста, не удаляйте и не изменяйте их самовольно. Только если того требует задание или наставник.
-
-https://25.javascript.htmlacademy.pro/keksobooking/data
-https://25.javascript.htmlacademy.pro/keksobooking/
